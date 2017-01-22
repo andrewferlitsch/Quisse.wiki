@@ -6,18 +6,18 @@
 
 ## SPRINTS
 
-** Sprint 6 - End Jan. 22
+**Sprint 6 - End Jan. 22
 
 1. COMPLETED Break off as subproject from Portland Data Science github project into its own project
 2. COMPLETED Create 50 level requirements document
 
-** Sprint 5 - End Jan. 15**
+**Sprint 5 - End Jan. 15**
 
 1. COMPLETED Remove remainder of JQuery dependencies from Controllers
 2. COMPLETED Start Technical Coding Exercises Guide
 3. COMPLETED Show & Tell and get feedback
 
-** Sprint 4 - End Jan. 8**
+**Sprint 4 - End Jan. 8**
 
 1. COMPLETED Add Additional Questions
 2. COMPLETED Review and make updates to existing Questions
