@@ -1,0 +1,44 @@
+## Interview Application - Agile Methodology with Extreme Programming
+* Short Development Releases
+* Code Reviews
+* Extensive Unit Testing
+* Delay Features until needed
+
+## SPRINTS
+
+** Sprint 6 - End Jan. 22
+
+1. COMPLETED Break off as subproject from Portland Data Science github project into its own project
+2. COMPLETED Create 50 level requirements document
+
+** Sprint 5 - End Jan. 15**
+
+1. COMPLETED Remove remainder of JQuery dependencies from Controllers
+2. COMPLETED Start Technical Coding Exercises Guide
+3. COMPLETED Show & Tell and get feedback
+
+** Sprint 4 - End Jan. 8**
+
+1. COMPLETED Add Additional Questions
+2. COMPLETED Review and make updates to existing Questions
+3. COMPLETED Update Schema to support Toggle mode to show Questions/Answers in Gaming mode.
+
+**Sprint 3 - End Jan. 1**
+
+1. COMPLETED Create 20 new questions/answers
+2. COMPLETED Continue developing Admin Form
+3. COMPLETED Start backend infrastructure for user and admin login.
+
+**Sprint 2 - End Dec. 25**
+
+1. COMPLETED Break up the existing_questions.sql into individual files based on category.
+2. COMPLETED Load existing and new questions into fresh database
+3. COMPLETED view them using the admin form (select Load and then List). Look for problems or ways to improve the List function of the admin form.
+4. COMPLETED Prototype a new admin form
+
+**Sprint 1 - End Dec. 18**
+
+1. COMPLETED Setup Access to AWS
+2. COMPLETED Setup PHP/MySQL on DEV box
+3. COMPLETED Create 20 new answers
+4. COMPLETED Extract 250 questions from hardcoded list in controllers.
