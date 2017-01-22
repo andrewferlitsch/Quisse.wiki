@@ -6,7 +6,7 @@
 
 ## SPRINTS
 
-**Sprint 6 - End Jan. 22
+**Sprint 6 - End Jan. 22**
 
 1. COMPLETED Break off as subproject from Portland Data Science github project into its own project
 2. COMPLETED Create 50 level requirements document
