@@ -6,6 +6,12 @@
 
 ## SPRINTS
 
+**Sprint 7 - End Jan. 29**
+
+1. Performance Improvement, load questions per category when category is viewed (vs. loading all questions).
+2. Add new questions/answers.
+3. Update Q&A section to display as flashcards.
+
 **Sprint 6 - End Jan. 22**
 
 1. COMPLETED Break off as subproject from Portland Data Science github project into its own project
