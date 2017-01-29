@@ -8,9 +8,11 @@
 
 **Sprint 7 - End Jan. 29**
 
-1. Performance Improvement, load questions per category when category is viewed (vs. loading all questions).
-2. Add new questions/answers.
-3. Update Q&A section to display as flashcards.
+1. COMPLETED Performance Improvement, load questions per category when category is viewed (vs. loading all questions).
+2. COMPLETED Add new questions/answers.
+3. COMPLETED Update Q&A section to display as flashcards.
+4. COMPLETED Improve Web Responsiveness for mobile phones.
+5. COMPLETED Add remaining python code examples to coding examples.
 
 **Sprint 6 - End Jan. 22**
 
