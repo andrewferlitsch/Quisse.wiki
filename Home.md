@@ -11,9 +11,9 @@
 1. DONE Refine UI per Product Owner Review
 2. DONE Add new questions/answers
 3. DONE Fix bugs found by Usability Testing
-4. Make professional README for github
+4. DONE Make professional README for github
 5. Compose email for mini-launch announcement
-6. Host on its own domain (quisse.com)
+6. DONE Host on its own domain (quisse.com)
 
 **Sprint 7 - End Jan. 29, 2017**
 
