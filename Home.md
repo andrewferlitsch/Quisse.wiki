@@ -6,7 +6,16 @@
 
 ## SPRINTS
 
-**Sprint 7 - End Jan. 29**
+**Sprint 8 - End Feb. 5, 2017**
+
+1. DONE Refine UI per Product Owner Review
+2. DONE Add new questions/answers
+3. DONE Fix bugs found by Usability Testing
+4. Make professional README for github
+5. Compose email for mini-launch announcement
+6. Host on its own domain (quisse.com)
+
+**Sprint 7 - End Jan. 29, 2017**
 
 1. COMPLETED Performance Improvement, load questions per category when category is viewed (vs. loading all questions).
 2. COMPLETED Add new questions/answers.
@@ -14,37 +23,37 @@
 4. COMPLETED Improve Web Responsiveness for mobile phones.
 5. COMPLETED Add remaining python code examples to coding examples.
 
-**Sprint 6 - End Jan. 22**
+**Sprint 6 - End Jan. 22, 2017**
 
 1. COMPLETED Break off as subproject from Portland Data Science github project into its own project
 2. COMPLETED Create 50 level requirements document
 
-**Sprint 5 - End Jan. 15**
+**Sprint 5 - End Jan. 15, 2017**
 
 1. COMPLETED Remove remainder of JQuery dependencies from Controllers
 2. COMPLETED Start Technical Coding Exercises Guide
 3. COMPLETED Show & Tell and get feedback
 
-**Sprint 4 - End Jan. 8**
+**Sprint 4 - End Jan. 8, 2017**
 
 1. COMPLETED Add Additional Questions
 2. COMPLETED Review and make updates to existing Questions
 3. COMPLETED Update Schema to support Toggle mode to show Questions/Answers in Gaming mode.
 
-**Sprint 3 - End Jan. 1**
+**Sprint 3 - End Jan. 1, 2017**
 
 1. COMPLETED Create 20 new questions/answers
 2. COMPLETED Continue developing Admin Form
 3. COMPLETED Start backend infrastructure for user and admin login.
 
-**Sprint 2 - End Dec. 25**
+**Sprint 2 - End Dec. 25, 2016**
 
 1. COMPLETED Break up the existing_questions.sql into individual files based on category.
 2. COMPLETED Load existing and new questions into fresh database
 3. COMPLETED view them using the admin form (select Load and then List). Look for problems or ways to improve the List function of the admin form.
 4. COMPLETED Prototype a new admin form
 
-**Sprint 1 - End Dec. 18**
+**Sprint 1 - End Dec. 18, 2016**
 
 1. COMPLETED Setup Access to AWS
 2. COMPLETED Setup PHP/MySQL on DEV box
