@@ -6,13 +6,20 @@
 
 ## SPRINTS
 
+**Sprint 9 - End Feb. 12, 2017**
+
+1. DONE Consolidate Controller Code
+2. Collect Analytics/Timestamps
+
+### MINI-LAUNCH: Feb. 5, 2017
+
 **Sprint 8 - End Feb. 5, 2017**
 
 1. DONE Refine UI per Product Owner Review
 2. DONE Add new questions/answers
 3. DONE Fix bugs found by Usability Testing
 4. DONE Make professional README for github
-5. Compose email for mini-launch announcement
+5. DONE Compose email for mini-launch announcement
 6. DONE Host on its own domain (quisse.com)
 
 **Sprint 7 - End Jan. 29, 2017**
