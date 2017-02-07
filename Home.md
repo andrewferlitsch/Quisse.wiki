@@ -15,12 +15,12 @@
 
 **Sprint 8 - End Feb. 5, 2017**
 
-1. DONE Refine UI per Product Owner Review
-2. DONE Add new questions/answers
-3. DONE Fix bugs found by Usability Testing
-4. DONE Make professional README for github
-5. DONE Compose email for mini-launch announcement
-6. DONE Host on its own domain (quisse.com)
+1. COMPLETED Refine UI per Product Owner Review
+2. COMPLETED Add new questions/answers
+3. COMPLETED Fix bugs found by Usability Testing
+4. COMPLETED Make professional README for github
+5. COMPLETED Compose email for mini-launch announcement
+6. COMPLETED Host on its own domain (quisse.com)
 
 **Sprint 7 - End Jan. 29, 2017**
 
