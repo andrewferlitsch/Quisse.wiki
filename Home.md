@@ -8,8 +8,11 @@
 
 **Sprint 9 - End Feb. 12, 2017**
 
-1. DONE Consolidate Controller Code
-2. Collect Analytics/Timestamps
+1. COMPLETED Consolidate Controller Code
+2. COMPLETED Collect Analytics/Timestamps
+3. COMPLETED Make Coding Challenges Web Responsive/Professional Look
+4. Add 200 QA to database
+5. Make Publish Format of Coding Challenges
 
 ### MINI-LAUNCH: Feb. 5, 2017
 
