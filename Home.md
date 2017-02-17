@@ -6,13 +6,19 @@
 
 ## SPRINTS
 
+**Sprint 10 - End Feb. 19, 2017**
+
+1. COMPLETED UX Design Updates
+2. COMPLETED Add 100 QA to database (800 goal).
+3.
+
 **Sprint 9 - End Feb. 12, 2017**
 
 1. COMPLETED Consolidate Controller Code
 2. COMPLETED Collect Analytics/Timestamps
 3. COMPLETED Make Coding Challenges Web Responsive/Professional Look
-4. Add 200 QA to database
-5. Make Publish Format of Coding Challenges
+4. COMPLETED Add 100 QA to database (700 goal).
+5. COMPLETED Make Publish Format of Coding Challenges
 
 ### MINI-LAUNCH: Feb. 5, 2017
 
