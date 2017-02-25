@@ -10,7 +10,8 @@
 
 1. COMPLETED UX Design Updates
 2. COMPLETED Add 100 QA to database (800 goal).
-3.
+3. COMPLETED Collect Timing Data for Q&A flashcard interaction of users
+4. IN PROGRESS Initiate Building Relationships with Subject Matter Expertise from Accredited Sources.
 
 **Sprint 9 - End Feb. 12, 2017**
 
