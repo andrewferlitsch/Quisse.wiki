@@ -6,20 +6,28 @@
 
 ## SPRINTS
 
+**Sprint 12 - End Mar. 5, 2017**
+
+1. COMPLETED Complete Javascript examples.
+2. COMPLETED Add Quisse for Kids - Auto-generation of Early Math Q&A
+3. Start Natural Language Processing (NLP) Infrastructure to support auto-generation of Multi-Choice
+4. Onboard Scrum Master (Craig)
+
 ### 1st Iterative Release Build, Feb. 26, 2017
 
 **Sprint 11 - End Feb. 26, 2017**
 
-1. COMPLETED Initiate Building Relationships with Subject Matter Expertise from Accredited Sources.
-2. COMPLETED Make Refinements to Collecting Timing Data. Upgrade Database to accumulate data.
-3. COMPLETED Minor UX Design revisions from Product Owner
+1. COMPLETED Make Refinements to Collecting Timing Data. Upgrade Database to accumulate data.
+2. COMPLETED Minor UX Design revisions from Product Owner
+3. COMPLETED Add Javascript Examples to Coding Section
+4. COMPLETED Make Agreement with Tech Academy to Verify Q&A as Subject Matter Experts
 
 **Sprint 10 - End Feb. 19, 2017**
 
 1. COMPLETED UX Design Updates
 2. COMPLETED Add 100 QA to database (800 goal).
-3. COMPLETED Collect Timing Data for Q&A flashcard interaction of users
-
+3. COMPLETED Collect Timing Data for Q&A flashcard interaction of 
+4. COMPLETED Initiate Building Relationships with Subject Matter Expertise from Accredited Sources.
 
 **Sprint 9 - End Feb. 12, 2017**
 
