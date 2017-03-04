@@ -6,12 +6,20 @@
 
 ## SPRINTS
 
+### 1st Iterative Release Build, Feb. 26, 2017
+
+**Sprint 11 - End Feb. 26, 2017**
+
+1. COMPLETED Initiate Building Relationships with Subject Matter Expertise from Accredited Sources.
+2. COMPLETED Make Refinements to Collecting Timing Data. Upgrade Database to accumulate data.
+3. COMPLETED Minor UX Design revisions from Product Owner
+
 **Sprint 10 - End Feb. 19, 2017**
 
 1. COMPLETED UX Design Updates
 2. COMPLETED Add 100 QA to database (800 goal).
 3. COMPLETED Collect Timing Data for Q&A flashcard interaction of users
-4. IN PROGRESS Initiate Building Relationships with Subject Matter Expertise from Accredited Sources.
+
 
 **Sprint 9 - End Feb. 12, 2017**
 
