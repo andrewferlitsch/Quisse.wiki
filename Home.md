@@ -13,6 +13,7 @@
 3. COMPLETED Start Natural Language Processing (NLP) Infrastructure to support auto-generation of Multi-Choice
 4. Onboard Scrum Master (Craig)
 5. COMPLETED Refine UX Design from Project Observer Suggestions with Product Owner Approval
+6. Start Admin Dashboard
 
 ### 1st Iterative Release Build, Feb. 26, 2017
 
