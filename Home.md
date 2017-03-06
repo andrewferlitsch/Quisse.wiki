@@ -11,9 +11,10 @@
 1. COMPLETED Complete Javascript examples.
 2. COMPLETED Add Quisse for Kids - Auto-generation of Early Math Q&A
 3. COMPLETED Start Natural Language Processing (NLP) Infrastructure to support auto-generation of Multi-Choice
-4. Onboard Scrum Master (Craig)
-5. COMPLETED Refine UX Design from Project Observer Suggestions with Product Owner Approval
+4. COMPLETED Refine UX Design from Project Observer Suggestions with Product Owner Approval
+5. COMPLETED Add 100 questions (900 goal)
 6. Start Admin Dashboard
+7. Onboard Scrum Master (Craig)
 
 ### 1st Iterative Release Build, Feb. 26, 2017
 
