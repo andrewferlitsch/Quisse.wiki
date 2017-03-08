@@ -7,6 +7,7 @@
 ## SPRINTS
 
 **Sprint 13 - End Mar. 12, 2017**
+
 1. COMPLETED onboard Scrum Master (Craig)
 2. Onboard Agile Tester (Debra)
 3. COMPLETED Complete Design of Admin Dashboard for Q&A section
