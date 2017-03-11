@@ -9,11 +9,12 @@
 **Sprint 13 - End Mar. 12, 2017**
 
 1. COMPLETED onboard Scrum Master (Craig)
-2. Onboard Agile Tester (Debra)
+2. COMPLETED Onboard Agile Tester (Debra)
 3. COMPLETED Complete Design of Admin Dashboard for Q&A section
 4. COMPLETED Add Adaptive Test Selection based on Correct answers
-5. Add Learn Question difficulty from Timing Metrics
-6. Start Multi-Choice section
+5. COMPLETED Start Multi-Choice section
+6. Update Admin Dashboard for NLP actions
+7. Add Learn Question difficulty from Timing Metrics
 
 **Sprint 12 - End Mar. 5, 2017**
 
