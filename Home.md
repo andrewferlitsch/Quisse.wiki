@@ -13,8 +13,9 @@
 3. COMPLETED Complete Design of Admin Dashboard for Q&A section
 4. COMPLETED Add Adaptive Test Selection based on Correct answers
 5. COMPLETED Start Multi-Choice section
-6. Update Admin Dashboard for NLP actions
-7. Add Learn Question difficulty from Timing Metrics
+6. COMPLETED Make About/Advice/Contact part of SPA design.
+7. Update Admin Dashboard for NLP actions
+8. Add Learn Question difficulty from Timing Metrics
 
 **Sprint 12 - End Mar. 5, 2017**
 
