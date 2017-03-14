@@ -6,6 +6,16 @@
 
 ## SPRINTS
 
+**Sprint 14 - End Mar. 19, 2017**
+
+1. COMPLETED Finish learning difficulty level from timing metrics
+2. Fix remaining bugs in Admin Dashboard
+3. Fix User Reported Bugs
+4. Implement Bug Tracking/Version Control
+5. Redesign Reset/Score Feature
+6. Finish raw design of Multi-Choice
+7. Add 100 questions (1000 goal)
+
 **Sprint 13 - End Mar. 12, 2017**
 
 1. COMPLETED onboard Scrum Master (Craig)
@@ -14,8 +24,8 @@
 4. COMPLETED Add Adaptive Test Selection based on Correct answers
 5. COMPLETED Start Multi-Choice section
 6. COMPLETED Make About/Advice/Contact part of SPA design.
-7. Update Admin Dashboard for NLP actions
-8. Add Learn Question difficulty from Timing Metrics
+7. COMPLETED Update Admin Dashboard for NLP actions
+8. PARTIAL Add Learn Question difficulty from Timing Metrics
 
 **Sprint 12 - End Mar. 5, 2017**
 
