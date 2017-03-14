@@ -9,9 +9,9 @@
 **Sprint 14 - End Mar. 19, 2017**
 
 1. COMPLETED Finish learning difficulty level from timing metrics
-2. Fix remaining bugs in Admin Dashboard
+2. COMPLETED Fix remaining bugs in Admin Dashboard
 3. Fix User Reported Bugs
-4. Implement Bug Tracking/Version Control
+4. COMPLETED Implement Bug Tracking/Version Control
 5. Redesign Reset/Score Feature
 6. Finish raw design of Multi-Choice
 7. Add 100 questions (1000 goal)
