@@ -10,11 +10,12 @@
 
 1. COMPLETED Finish learning difficulty level from timing metrics
 2. COMPLETED Fix remaining bugs in Admin Dashboard
-3. Fix User Reported Bugs
+3. COMPLETED Fix User Reported Bugs
 4. COMPLETED Implement Bug Tracking/Version Control
-5. Redesign Reset/Score Feature
-6. Finish raw design of Multi-Choice
-7. Add 100 questions (1000 goal)
+5. COMPLETED Add 100 questions (1000 goal)
+6. COMPLETED Enable setting question level from learned timing metrics.
+7. PARTIAL Redesign Reset/Score Feature
+8. Finish raw design of Multi-Choice
 
 **Sprint 13 - End Mar. 12, 2017**
 
