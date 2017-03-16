@@ -14,8 +14,8 @@
 4. COMPLETED Implement Bug Tracking/Version Control
 5. COMPLETED Add 100 questions (1000 goal)
 6. COMPLETED Enable setting question level from learned timing metrics.
-7. PARTIAL Redesign Reset/Score Feature
-8. Finish raw design of Multi-Choice
+7. COMPLETED Redesign Reset/Score Feature
+8. PARTIAL Finish raw design of Multi-Choice
 
 **Sprint 13 - End Mar. 12, 2017**
 
