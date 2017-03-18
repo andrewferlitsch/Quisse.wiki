@@ -6,6 +6,8 @@
 
 ## SPRINTS
 
+### 2nd Iterative Release Build, Mar. 19, 2017
+
 **Sprint 14 - End Mar. 19, 2017**
 
 1. COMPLETED Finish learning difficulty level from timing metrics
@@ -15,7 +17,8 @@
 5. COMPLETED Add 100 questions (1000 goal)
 6. COMPLETED Enable setting question level from learned timing metrics.
 7. COMPLETED Redesign Reset/Score Feature
-8. PARTIAL Finish raw design of Multi-Choice
+8. COMPLETED Finish first design of Multi-Choice
+9. COMPLETED Add How to use Product in About page.
 
 **Sprint 13 - End Mar. 12, 2017**
 
