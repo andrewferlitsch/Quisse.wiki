@@ -10,7 +10,7 @@
 
 1. COMPLETED Add Machine Learning Category and Questions (1100 goal)
 2. PARTIAL Fix Bugs reported by Agile Tester (Debra)
-3. Refactor Adaptive Test Selector code.
+3. COMPLETED Refactor Adaptive Test Selector code.
 
 ### 2nd Iterative Release Build, Mar. 19, 2017
 
