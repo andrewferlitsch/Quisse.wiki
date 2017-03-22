@@ -6,6 +6,12 @@
 
 ## SPRINTS
 
+**Sprint 15 - End Mar. 26, 2017**
+
+1. COMPLETED Add Machine Learning Category and Questions (1100 goal)
+2. PARTIAL Fix Bugs reported by Agile Tester (Debra)
+3. Refactor Adaptive Test Selector code.
+
 ### 2nd Iterative Release Build, Mar. 19, 2017
 
 **Sprint 14 - End Mar. 19, 2017**
