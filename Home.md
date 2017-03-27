@@ -6,11 +6,14 @@
 
 ## SPRINTS
 
+**Sprint 16 - End Apr. 2, 2017**
+
 **Sprint 15 - End Mar. 26, 2017**
 
 1. COMPLETED Add Machine Learning Category and Questions (1100 goal)
-2. PARTIAL Fix Bugs reported by Agile Tester (Debra)
+2. COMPLETED Fix Bugs reported by Agile Tester (Debra)
 3. COMPLETED Refactor Adaptive Test Selector code.
+4. COMPLETED Start User Management interface.
 
 ### 2nd Iterative Release Build, Mar. 19, 2017
 
