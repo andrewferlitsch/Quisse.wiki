@@ -8,6 +8,11 @@
 
 **Sprint 16 - End Apr. 2, 2017**
 
+1. COMPLETED Refactor Multi-Choice NLP matching similar method
+2. Fix Bugs reported by Agile Tester
+3. Finish enhancements to Admin Dashboard
+4. Add Login/Security for Admin
+
 **Sprint 15 - End Mar. 26, 2017**
 
 1. COMPLETED Add Machine Learning Category and Questions (1100 goal)
