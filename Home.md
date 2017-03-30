@@ -11,8 +11,9 @@
 1. COMPLETED Refactor Multi-Choice NLP matching similar method
 2. COMPLETED Fix Bugs reported by Agile Tester (Debra)
 3. COMPLETED Refactor Quisse for Kids
-4. Finish enhancements to Admin Dashboard
-5. Add Login/Security for Admin
+4. COMPLETED Finish enhancements to Admin Dashboard
+5. COMPLETED Finish Implementing Group category in Quisse for Kids
+6. Add Login/Security for Admin
 
 **Sprint 15 - End Mar. 26, 2017**
 
