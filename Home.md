@@ -14,7 +14,8 @@
 4. COMPLETED Finish enhancements to Admin Dashboard
 5. COMPLETED Finish User Management
 6. COMPLETED Finish Implementing Group category in Quisse for Kids
-7. Add Login/Security for Admin
+7. COMPLETED Add Login/Security for Admin
+8. PARTIAL Start Login for Users
 
 **Sprint 15 - End Mar. 26, 2017**
 
