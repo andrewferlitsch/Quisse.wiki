@@ -15,9 +15,9 @@
 5. COMPLETED Finish User Management
 6. COMPLETED Finish Implementing Group category in Quisse for Kids
 7. COMPLETED Add Login/Security for Admin
-8. COMPLETED Start Login for Users
+8. COMPLETED Start Login for Users (FB and LinkedIn)
 9. COMPLETED Add timer for questions
-10. PARTIAL Add saving test status for users.
+10. COMPLETED Add saving test status for users.
 
 **Sprint 15 - End Mar. 26, 2017**
 
