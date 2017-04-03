@@ -6,6 +6,8 @@
 
 ## SPRINTS
 
+### 3rd Iterative Release Build, Apr. 3, 2017
+
 **Sprint 16 - End Apr. 2, 2017**
 
 1. COMPLETED Refactor Multi-Choice NLP matching similar method
