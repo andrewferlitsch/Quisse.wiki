@@ -6,6 +6,13 @@
 
 ## SPRINTS
 
+**Sprint 17 - End Apr. 9, 2017**
+
+1. COMPLETED Fix Bugs
+2. COMPLETED Add Questions (Goal 1400)
+3. COMPLETED Integrate Docker Build (Craig)
+4. Add Test Badges
+
 ### 3rd Iterative Release Build, Apr. 3, 2017
 
 **Sprint 16 - End Apr. 2, 2017**
