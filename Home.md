@@ -6,6 +6,13 @@
 
 ## SPRINTS
 
+**Sprint 18 - End Apr. 16, 2017**
+
+1. COMPLETED Redesign UX for Next buttons.
+2. Redesign UX for Select Category
+3. Add Badges
+4. Bug Fixes
+
 **Sprint 17 - End Apr. 9, 2017**
 
 1. COMPLETED Fix Bugs
