@@ -12,6 +12,7 @@
 2. Redesign UX for Select Category
 3. Add Badges
 4. Bug Fixes
+5. Draft Provisional for Multi-Choice
 
 **Sprint 17 - End Apr. 9, 2017**
 
