@@ -9,10 +9,10 @@
 **Sprint 18 - End Apr. 16, 2017**
 
 1. COMPLETED Redesign UX for Next buttons.
-2. Redesign UX for Select Category
+2. COMPLETED Redesign UX for Select Category
 3. Add Badges
 4. Bug Fixes
-5. Draft Provisional for Multi-Choice
+5. COMPLETED Draft Provisional for Multi-Choice
 
 **Sprint 17 - End Apr. 9, 2017**
 
