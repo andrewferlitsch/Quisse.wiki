@@ -20,7 +20,8 @@
 2. COMPLETED Add Questions (Goal 1400)
 3. COMPLETED Integrate Docker Build (Craig)
 4. COMPLETED Write White Paper on Multiple Choice.
-4. Add Test Badges
+5. COMPLETED Add Artificial Intelligence Category
+6. Add Test Badges
 
 ### 3rd Iterative Release Build, Apr. 3, 2017
 
