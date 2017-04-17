@@ -10,9 +10,8 @@
 
 1. COMPLETED Redesign UX for Next buttons.
 2. COMPLETED Redesign UX for Select Category
-3. Add Badges
-4. Bug Fixes
-5. COMPLETED Draft Provisional for Multi-Choice
+3. COMPLETED Bug Fixes
+4. COMPLETED Draft Provisional for Multi-Choice
 
 **Sprint 17 - End Apr. 9, 2017**
 
