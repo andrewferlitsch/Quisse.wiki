@@ -6,6 +6,12 @@
 
 ## SPRINTS
 
+**Sprint 19 - End Apr. 23, 2017**
+1. COMPLETED Add Q&A (goal 1500)
+2. COMPLETED Publish Whitepaper on Grouping
+3. Add Display Test Result Badges
+4. Admin Dashboard bug fixes
+
 **Sprint 18 - End Apr. 16, 2017**
 
 1. COMPLETED Redesign UX for Next buttons.
