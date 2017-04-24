@@ -9,8 +9,9 @@
 **Sprint 19 - End Apr. 23, 2017**
 1. COMPLETED Add Q&A (goal 1500)
 2. COMPLETED Publish Whitepaper on Grouping
-3. Add Display Test Result Badges
-4. Admin Dashboard bug fixes
+3. COMPLETED Add Display Test Result Badges
+4. COMPLETED Write Presentation on Multiple Choice/NLP Algorithm
+5. Admin Dashboard bug fixes
 
 **Sprint 18 - End Apr. 16, 2017**
 
